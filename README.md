@@ -134,6 +134,11 @@ Cold days need more room. Warm spring days need less. If you ride in both, size 
 - [Doorek GlideFlow Shell Baggy Ski Pants at Snowears: specs, size chart and buying guide](docs/doorek-glideflow-shell-baggy-ski-pants-snowears-guide.md)
 - [Doorek 3L Baggy Realm Down Ski Jacket at Snowears: specs, size chart and buying guide](docs/doorek-3l-baggy-realm-down-ski-jacket-snowears-guide.md)
 - [SnoWears Minimalist Baggy Snow Pants at Snowears: specs, size chart and buying guide](docs/snowears-minimalist-baggy-snow-pants-guide.md)
+- [SnoWears Minimalist Baggy Snow Jacket at Snowears: specs, size chart and buying guide](docs/snowears-minimalist-baggy-snow-jacket-guide.md)
+- [SnoWears X Taevis All-Terrain Baggy Cargo Snow Trousers at Snowears: specs, size chart and buying guide](docs/snowears-x-taevis-all-terrain-baggy-cargo-snow-trousers-guide.md)
+- [LITAN Gateway Shell Pullover Jacket at Snowears: specs, size chart and buying guide](docs/litan-gateway-shell-pullover-jacket-snowears-guide.md)
+- [LITAN Gateway Baggy Cargo Pants at Snowears: specs, size chart and buying guide](docs/litan-gateway-baggy-cargo-pants-snowears-guide.md)
+- [LITAN Urban Oversized Snow Jacket at Snowears: specs, size chart and buying guide](docs/litan-urban-oversized-snow-jacket-snowears-guide.md)
 
 ## About this repository
 
