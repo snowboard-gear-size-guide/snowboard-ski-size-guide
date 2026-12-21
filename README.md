@@ -116,6 +116,12 @@ Cold days need more room. Warm spring days need less. If you ride in both, size 
 - Buying only by height and weight, without waist, hip and chest numbers.
 - Ignoring layers.
 
+## More guides
+
+- [How to choose baggy snow pants](docs/how-to-choose-baggy-snow-pants.md)
+- [Snow jacket fit and sizing guide](docs/snow-jacket-fit-and-sizing-guide.md)
+- [What to wear snowboarding: a simple layering guide](docs/what-to-wear-snowboarding-layering-guide.md)
+
 ## About this repository
 
 This project is maintained by an independent contributor. The advice here is general and is not a substitute for a brand's own size chart. Corrections and suggestions are welcome through GitHub issues.
