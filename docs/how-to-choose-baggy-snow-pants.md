@@ -1,10 +1,27 @@
-# How to Choose Baggy Snow Pants
+# Snowears Baggy Snow Pants: How to Choose the Right Size and Fit
 
-> **Disclosure:** Unofficial guide by someone who does marketing work for [Snowears](https://snowears.com/). The link marked "affiliate link" below is an affiliate link, so the author may earn a commission if you buy through it, at no extra cost to you. Back to the [main size guide](../README.md).
+> **Disclosure:** Unofficial guide by someone who does marketing work for [Snowears (affiliate link)](https://pickmondo.com/go/snowears). Links marked "affiliate link" are affiliate links, so the author may earn a commission if you buy through them, at no extra cost to you. Product photos belong to Snowears. Back to the [main size guide](../README.md).
 
-Baggy snow pants are about movement and a relaxed look, but "baggy" does not mean "any size will do". A pair that is too long drags and wears out at the hem. A pair that is too loose at the waist slips down. Use this page to get the balance right.
+Baggy snow pants are all about freedom of movement and a relaxed look, but the wrong size can ruin both. Pants that are too long drag and wear out at the hem. Pants that are too loose at the waist slip down. This guide explains how to choose baggy snow pants in the right size and fit, using examples from the [Snowears (affiliate link)](https://pickmondo.com/go/snowears) range.
 
-## 1. Measure first
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://snowears.com/products/oddyeddy-sea-akantha-baggy-snow-pants-unisex"><img src="https://snowears.com/cdn/shop/files/oddyeddy-sea-akantha-baggy-snow-pants-unisex-3698358.png" width="240" alt="OddyEddy Sea-Akantha Baggy Snow Pants, a wide-leg baggy snow pant sold by Snowears"></a><br>
+      <sub>OddyEddy Sea-Akantha Baggy Snow Pants - Unisex</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://snowears.com/products/litan-2l-voltage-insulated-snow-pants-unisex"><img src="https://snowears.com/cdn/shop/files/LITAN_2L_Voltage_Insulated_Snow_Pants_2.webp" width="240" alt="LITAN 2L Voltage Insulated Snow Pants sold by Snowears"></a><br>
+      <sub>LITAN 2L Voltage Insulated Snow Pants - Unisex</sub>
+    </td>
+  </tr>
+</table>
+
+## What are baggy snow pants?
+
+Baggy snow pants have a wider, looser cut than traditional slim snow pants. They leave room for knee and hip movement and for layers underneath. Different brands cut "baggy" differently, so compare the garment measurements on the product page rather than relying on the size letter alone.
+
+## Step 1: Measure yourself
 
 | Measurement | How to take it |
 | --- | --- |
@@ -13,38 +30,52 @@ Baggy snow pants are about movement and a relaxed look, but "baggy" does not mea
 | Inseam | Crotch to ankle bone, along the inner leg |
 | Boot height | Standing, floor to the top of your snowboard or ski boot |
 
-Compare these numbers with the size chart on the product page. Brands label baggy cuts differently, so a "medium" in one brand can fit like a "large" in another.
+Compare these numbers with the size chart on the product page of the exact pants you want.
 
-## 2. Decide how baggy you want to go
+## Step 2: Choose how baggy you want to go
 
-- **Relaxed:** room to move, hem clears the boot. A good starting point if you are unsure.
-- **Wide leg:** a clearly oversized silhouette. Check the garment measurements, not just the size letter.
-- **Very oversized:** the legs cover most of the boot. Look for an adjustable hem or boot gaiter so snow does not get in.
+- **Relaxed:** room to move and the hem clears the boot. A good starting point.
+- **Wide leg:** a clearly oversized silhouette. Check garment measurements, not just the size letter.
+- **Very oversized:** the legs cover most of the boot. Look for an adjustable hem or boot gaiter so snow stays out.
 
-## 3. Check the fit points
+## Step 3: Check the fit points
 
-1. **Waist:** it should stay up with a belt or the built-in adjuster. Loose is fine, falling down is not.
-2. **Rise:** sit down and squat. The back of the waistband should not pull away or dig in.
+1. **Waist:** it should stay up with a belt or built-in adjuster.
+2. **Rise:** sit and squat. The back of the waistband should not pull away or dig in.
 3. **Length:** with boots on, the hem should reach the top of the boot without dragging under the heel.
 4. **Knees:** bend deeply. The fabric should not tighten across the knee.
 
-## 4. Features worth looking for
+## Features to look for in baggy snow pants
 
 - Adjustable waist and hem
 - Inner snow gaiter or boot cuff
-- Reinforced hem patch where the boot rubs
-- Pockets that are easy to reach with gloves on
+- Reinforced hem where the boot rubs
+- Pockets you can reach with gloves on
 - Vents for warm spring days
 
-## 5. Quick try-on test
+## Quick try-on checklist
 
 - [ ] I can squat and sit without the pants pulling.
 - [ ] The hem clears the ground with my boots on.
 - [ ] The waist stays put when I walk and bend.
 - [ ] I can fit my usual base and mid layer underneath.
 
-## Where to see baggy fits
+## FAQ: baggy snow pants sizing
 
-[Snowears (affiliate link)](https://pickmondo.com/go/snowears) sells baggy snow pants and other riding gear. Always read the size chart on the product page before you order.
+### Should I size up in baggy snow pants?
+Usually not by default. Baggy cuts are already roomy, so compare the garment measurements with a pair you like and choose the size that gives the fit you want. If you are between sizes, think about the layers you wear and whether you prefer a looser or more controlled fit.
 
-*Next: [snow jacket fit and sizing](snow-jacket-fit-and-sizing-guide.md)*
+### How long should baggy snow pants be?
+With boots on, the hem should reach the top of the boot and not drag under your heel. Check the inseam on the size chart.
+
+### Can I wear baggy snow pants for skiing as well as snowboarding?
+Yes, many people wear them for both. Check boot clearance and the hem so snow stays out.
+
+### Where can I check the exact size chart?
+On the product page of the pants you are considering. Measurements and availability can change.
+
+## Shop baggy snow pants
+
+Browse baggy snow pants and other riding gear at [Snowears (affiliate link)](https://pickmondo.com/go/snowears). Read the size chart on each product page before you order.
+
+*Next: [Snowears snow jacket size guide](snow-jacket-fit-and-sizing-guide.md)*
