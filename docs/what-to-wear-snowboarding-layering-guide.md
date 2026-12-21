@@ -2,6 +2,10 @@
 
 > **Disclosure:** Unofficial guide by someone who does marketing work for [Snowears (affiliate link)](https://pickmondo.com/go/snowears). Links marked "affiliate link" are affiliate links, so the author may earn a commission if you buy through them, at no extra cost to you. Product photos belong to Snowears. Back to the [main size guide](../README.md).
 
+<p align="center">
+  <a href="https://pickmondo.com/go/snowears"><img src="https://img.shields.io/badge/SHOP%20SNOWBOARD%20OUTERWEAR%20AT%20SNOWEARS%20%E2%86%92-AFFILIATE%20LINK-2ea44f?style=for-the-badge" alt="Shop snowboard outerwear at Snowears (affiliate link)"></a>
+</p>
+
 Not sure what to wear snowboarding? The answer is layers. A good snowboard layering system keeps you dry and warm without feeling bulky, and it affects how you should size your jacket and pants. This guide covers the three layers and how to choose outerwear, with examples from the [Snowears (affiliate link)](https://pickmondo.com/go/snowears) range.
 
 <table>
