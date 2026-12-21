@@ -2,7 +2,7 @@
 
 An independent guide to choosing snowboard and ski clothing sizes, fit and layers.
 
-> **Disclosure:** This is an unofficial guide written by someone who does marketing work for [Snowears](https://snowears.com/). It is not an official Snowears document. Always check the size chart on the product page of the brand you buy from, because sizing differs between brands.
+> **Disclosure:** This is an unofficial guide written by someone who does marketing work for [Snowears](https://snowears.com/). It is not an official Snowears document. The Snowears link in the Resources section is an affiliate link, so the author may earn a commission if you buy through it, at no extra cost to you. Always check the size chart on the product page of the brand you buy from, because sizing differs between brands.
 
 ## Who this guide is for
 
@@ -93,7 +93,7 @@ This project is maintained by an independent contributor. The advice here is gen
 
 ## Resources
 
-- [Snowears](https://snowears.com/) - one example of an online snowboard and ski clothing store. Size charts are shown on product pages.
+- [Snowears (affiliate link)](https://pickmondo.com/go/snowears) - one example of an online snowboard and ski clothing store. Size charts are shown on product pages. The author may earn a commission if you buy through this link.
 
 ## License
 
