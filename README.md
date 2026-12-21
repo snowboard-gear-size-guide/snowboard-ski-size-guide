@@ -126,6 +126,8 @@ Cold days need more room. Warm spring days need less. If you ride in both, size 
 - [LITAN 2L Voltage Insulated Snow Jacket at Snowears: specs, size chart and buying guide](docs/litan-2l-voltage-insulated-snow-jacket-snowears-guide.md)
 - [LITAN 2L Voltage Insulated Snow Pants at Snowears: specs, size chart and buying guide](docs/litan-2l-voltage-insulated-snow-pants-snowears-guide.md)
 - [BCG 3L Frostline Ski Shell Jacket at Snowears: specs, size chart and buying guide](docs/bcg-3l-frostline-ski-shell-jacket-snowears-guide.md)
+- [Snow jacket waterproof ratings explained (10K, 15K, 20K and more) with Snowears examples](docs/snow-jacket-waterproof-ratings-explained-snowears.md)
+- [Baggy vs regular fit snow clothing: how to choose, with Snowears examples](docs/baggy-vs-regular-fit-snow-clothing-snowears.md)
 
 ## About this repository
 
