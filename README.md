@@ -123,6 +123,9 @@ Cold days need more room. Warm spring days need less. If you ride in both, size 
 - [What to wear snowboarding: a simple layering guide](docs/what-to-wear-snowboarding-layering-guide.md)
 - [OddyEddy Sea-Akantha baggy snow pants at Snowears: specs, size chart and buying guide](docs/oddyeddy-sea-akantha-baggy-snow-pants-snowears-guide.md)
 - [SnoWears Haze baggy snow jacket at Snowears: specs, size chart and buying guide](docs/snowears-haze-baggy-snow-jacket-guide.md)
+- [LITAN 2L Voltage Insulated Snow Jacket at Snowears: specs, size chart and buying guide](docs/litan-2l-voltage-insulated-snow-jacket-snowears-guide.md)
+- [LITAN 2L Voltage Insulated Snow Pants at Snowears: specs, size chart and buying guide](docs/litan-2l-voltage-insulated-snow-pants-snowears-guide.md)
+- [BCG 3L Frostline Ski Shell Jacket at Snowears: specs, size chart and buying guide](docs/bcg-3l-frostline-ski-shell-jacket-snowears-guide.md)
 
 ## About this repository
 
