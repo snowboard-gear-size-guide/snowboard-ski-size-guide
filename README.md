@@ -128,6 +128,12 @@ Cold days need more room. Warm spring days need less. If you ride in both, size 
 - [BCG 3L Frostline Ski Shell Jacket at Snowears: specs, size chart and buying guide](docs/bcg-3l-frostline-ski-shell-jacket-snowears-guide.md)
 - [Snow jacket waterproof ratings explained (10K, 15K, 20K and more) with Snowears examples](docs/snow-jacket-waterproof-ratings-explained-snowears.md)
 - [Baggy vs regular fit snow clothing: how to choose, with Snowears examples](docs/baggy-vs-regular-fit-snow-clothing-snowears.md)
+- [SnoWears 3L SideFlow Fleece Snow Pants at Snowears: specs, size chart and buying guide](docs/snowears-3l-sideflow-fleece-snow-pants-guide.md)
+- [SnoWears X Lucas All-Terrain Baggy Snow Trousers at Snowears: specs, size chart and buying guide](docs/snowears-x-lucas-all-terrain-baggy-snow-trousers-guide.md)
+- [Doorek GlideFlow Shell Baggy Ski Jacket at Snowears: specs, size chart and buying guide](docs/doorek-glideflow-shell-baggy-ski-jacket-snowears-guide.md)
+- [Doorek GlideFlow Shell Baggy Ski Pants at Snowears: specs, size chart and buying guide](docs/doorek-glideflow-shell-baggy-ski-pants-snowears-guide.md)
+- [Doorek 3L Baggy Realm Down Ski Jacket at Snowears: specs, size chart and buying guide](docs/doorek-3l-baggy-realm-down-ski-jacket-snowears-guide.md)
+- [SnoWears Minimalist Baggy Snow Pants at Snowears: specs, size chart and buying guide](docs/snowears-minimalist-baggy-snow-pants-guide.md)
 
 ## About this repository
 
