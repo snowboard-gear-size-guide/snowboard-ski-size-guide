@@ -8,7 +8,7 @@ An independent guide to choosing snowboard and ski clothing sizes, fit and layer
   <sub>Affiliate link: the author may earn a commission if you buy through it, at no extra cost to you.</sub>
 </p>
 
-> **Disclosure:** This is an unofficial guide written by someone who does marketing work for [Snowears](https://snowears.com/). It is not an official Snowears document. Links marked "affiliate link" in this guide are affiliate links, so the author may earn a commission if you buy through them, at no extra cost to you. Always check the size chart on the product page of the brand you buy from, because sizing differs between brands.
+> **Disclosure:** This is an unofficial guide written by someone who does marketing work for [Snowears (affiliate link)](https://pickmondo.com/go/snowears). It is not an official Snowears document. Links marked "affiliate link" in this guide are affiliate links, so the author may earn a commission if you buy through them, at no extra cost to you. Always check the size chart on the product page of the brand you buy from, because sizing differs between brands.
 
 ## Who this guide is for
 
@@ -43,7 +43,7 @@ Tip: for oversized styles, the brand size chart usually lists the garment's own 
 
 ## Examples of relaxed and baggy styles
 
-These product photos come from [Snowears](https://snowears.com/) and belong to Snowears. They are shown as examples of the relaxed and baggy fits described above. Always read the size chart on the product page, because measurements and availability can change.
+These product photos come from [Snowears (affiliate link)](https://pickmondo.com/go/snowears) and belong to Snowears. They are shown as examples of the relaxed and baggy fits described above. Always read the size chart on the product page, because measurements and availability can change.
 
 <table>
   <tr>
