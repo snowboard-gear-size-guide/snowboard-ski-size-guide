@@ -121,6 +121,8 @@ Cold days need more room. Warm spring days need less. If you ride in both, size 
 - [How to choose baggy snow pants](docs/how-to-choose-baggy-snow-pants.md)
 - [Snow jacket fit and sizing guide](docs/snow-jacket-fit-and-sizing-guide.md)
 - [What to wear snowboarding: a simple layering guide](docs/what-to-wear-snowboarding-layering-guide.md)
+- [OddyEddy Sea-Akantha baggy snow pants at Snowears: specs, size chart and buying guide](docs/oddyeddy-sea-akantha-baggy-snow-pants-snowears-guide.md)
+- [SnoWears Haze baggy snow jacket at Snowears: specs, size chart and buying guide](docs/snowears-haze-baggy-snow-jacket-guide.md)
 
 ## About this repository
 
