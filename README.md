@@ -1,2 +1,100 @@
-# snowboard-ski-size-guide
+# Snowboard & Ski Clothing Size Guide
+
 An independent guide to choosing snowboard and ski clothing sizes, fit and layers.
+
+> **Disclosure:** This is an unofficial guide written by someone who does marketing work for [Snowears](https://snowears.com/). It is not an official Snowears document. Always check the size chart on the product page of the brand you buy from, because sizing differs between brands.
+
+## Who this guide is for
+
+- First-time buyers of snowboard or ski clothing
+- Riders who want a relaxed, baggy fit and are unsure how far to size up
+- Anyone buying online who cannot try the item on first
+
+## Step 1: Take your measurements
+
+Use a soft tape measure and wear thin clothing. Write the numbers down in both centimetres and inches.
+
+| Measurement | How to take it | Used for |
+| --- | --- | --- |
+| Height | Stand straight against a wall, no shoes | Jackets, jumpsuits, pants length |
+| Chest | Around the fullest part, tape level under the arms | Jackets, hoodies, base layers |
+| Waist | Around the narrowest part of your torso | Pants, jumpsuits |
+| Hips | Around the fullest part of your hips | Pants, jumpsuits |
+| Inseam | Crotch to ankle bone along the inner leg | Pants length |
+| Head | Around the forehead, just above the eyebrows | Helmets, beanies |
+| Hand | Around the palm below the knuckles | Gloves and mittens |
+
+## Step 2: Choose a fit style
+
+| Fit | What it feels like | Sizing advice |
+| --- | --- | --- |
+| Slim | Close to the body | Choose your measured size, or size up if you plan to layer heavily |
+| Regular | Room for one mid layer | Choose your measured size |
+| Relaxed | Loose, easy movement | Choose your measured size and check the garment measurements |
+| Oversized / baggy | Deliberately roomy street style | Brands cut this differently, so compare garment measurements before deciding whether to size down |
+
+Tip: for oversized styles, the brand size chart usually lists the garment's own measurements. Compare these with a jacket or pair of pants you already own and like.
+
+## Step 3: Check each item type
+
+### Jackets
+
+- Arms should reach the wrists when you raise them, with no sleeve riding up.
+- You should be able to cross your arms and rotate your torso without the fabric pulling.
+- Leave room for a base layer and a mid layer.
+
+### Pants
+
+- Check waist, hips and inseam separately. Brands often use different cuts.
+- Boots should fit under the hem without the hem lifting when you bend your knees.
+- Baggy pants should still stay up with a belt or inner gaiter, so check the waist measurement too.
+
+### Base layers and hoodies
+
+- Base layers work best snug. Hoodies are usually worn looser.
+- If you are between sizes, think about how many layers you will wear underneath.
+
+### Helmets and goggles
+
+- Measure your head and use the brand's helmet chart. A helmet should be snug with no side-to-side movement.
+- Try goggles with your helmet if possible, so there is no large gap at the forehead.
+
+### Gloves and mittens
+
+- Fingertips should reach the end without being squeezed. Too tight reduces warmth.
+
+## Step 4: Think about layers
+
+1. Base layer, which sits against the skin and moves moisture away.
+2. Mid layer, such as fleece or a light insulated top, for warmth.
+3. Outer shell or insulated jacket and pants, for wind and snow protection.
+
+Cold days need more room. Warm spring days need less. If you ride in both, size for the layering you use most.
+
+## Checklist before you buy
+
+- [ ] I measured myself and wrote the numbers down.
+- [ ] I compared my numbers with the brand's size chart for this exact item.
+- [ ] I know which fit style I want (slim, regular, relaxed or baggy).
+- [ ] I checked the return and exchange policy before ordering.
+- [ ] I considered the layers I will wear underneath.
+- [ ] If I am between sizes, I know whether I prefer roomy or fitted.
+
+## Common mistakes
+
+- Using a size from another brand without checking the chart.
+- Forgetting inseam length when buying baggy pants.
+- Buying only by height and weight, without waist, hip and chest numbers.
+- Ignoring layers.
+
+## About this repository
+
+This project is maintained by an independent contributor. The advice here is general and is not a substitute for a brand's own size chart. Corrections and suggestions are welcome through GitHub issues.
+
+## Resources
+
+- [Snowears](https://snowears.com/) - one example of an online snowboard and ski clothing store. Size charts are shown on product pages.
+
+## License
+
+Text in this guide may be shared with credit to this repository.
