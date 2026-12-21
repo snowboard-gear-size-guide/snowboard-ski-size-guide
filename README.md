@@ -46,8 +46,8 @@ These product photos come from [Snowears](https://snowears.com/) and belong to S
       <sub>Baggy snow jacket</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://snowears.com/products/oddyeddy-sea-akantha-baggy-snow-pants-unisex"><img src="https://snowears.com/cdn/shop/files/oddyeddy-sea-akantha-baggy-snow-pants-unisex-3698358.png" width="220" alt="OddyEddy Sea-Akantha Baggy Snow Pants"></a><br>
-      <sub>Baggy snow pants</sub>
+      <a href="https://pickmondo.com/go/snowears"><img src="https://snowears.com/cdn/shop/files/oddyeddy-sea-akantha-baggy-snow-pants-unisex-3698358.png" width="220" alt="OddyEddy Sea-Akantha Baggy Snow Pants"></a><br>
+      <sub>Baggy snow pants (affiliate link)</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://snowears.com/products/litan-urban-half-zip-baggy-snow-anorak-unisex"><img src="https://snowears.com/cdn/shop/files/litan-urban-half-zip-baggy-snow-anorak-unisex-5118441.png" width="220" alt="LITAN Urban Half-Zip Baggy Snow Anorak"></a><br>
@@ -55,6 +55,8 @@ These product photos come from [Snowears](https://snowears.com/) and belong to S
     </td>
   </tr>
 </table>
+
+**Want to see how these fit in your size?** Browse the full range at [Snowears (affiliate link)](https://pickmondo.com/go/snowears). Check the size chart on each product page before you order. The author may earn a commission if you buy through this link, at no extra cost to you.
 
 ## Step 3: Check each item type
 
