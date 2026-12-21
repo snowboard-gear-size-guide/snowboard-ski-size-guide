@@ -35,6 +35,27 @@ Use a soft tape measure and wear thin clothing. Write the numbers down in both c
 
 Tip: for oversized styles, the brand size chart usually lists the garment's own measurements. Compare these with a jacket or pair of pants you already own and like.
 
+## Examples of relaxed and baggy styles
+
+These product photos come from [Snowears](https://snowears.com/) and belong to Snowears. They are shown as examples of the relaxed and baggy fits described above. Always read the size chart on the product page, because measurements and availability can change.
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://snowears.com/products/snowears-haze-baggy-snow-jacket-unisex"><img src="https://snowears.com/cdn/shop/files/007_DSC08763_1380x1840_503affac-d782-4e0f-b2ea-832f762f8fba.webp" width="220" alt="SnoWears Haze Baggy Snow Jacket"></a><br>
+      <sub>Baggy snow jacket</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://snowears.com/products/oddyeddy-sea-akantha-baggy-snow-pants-unisex"><img src="https://snowears.com/cdn/shop/files/oddyeddy-sea-akantha-baggy-snow-pants-unisex-3698358.png" width="220" alt="OddyEddy Sea-Akantha Baggy Snow Pants"></a><br>
+      <sub>Baggy snow pants</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://snowears.com/products/litan-urban-half-zip-baggy-snow-anorak-unisex"><img src="https://snowears.com/cdn/shop/files/litan-urban-half-zip-baggy-snow-anorak-unisex-5118441.png" width="220" alt="LITAN Urban Half-Zip Baggy Snow Anorak"></a><br>
+      <sub>Baggy half-zip anorak</sub>
+    </td>
+  </tr>
+</table>
+
 ## Step 3: Check each item type
 
 ### Jackets
