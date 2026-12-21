@@ -1,4 +1,4 @@
-# Snowboard & Ski Size Guide with [Snowears](https://snowears.com/) Examples (Unofficial)
+# Snowboard & Ski Size Guide with Snowears Examples
 
 An independent guide to choosing snowboard and ski clothing sizes, fit and layers.
 
