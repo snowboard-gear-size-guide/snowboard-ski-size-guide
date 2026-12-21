@@ -5,6 +5,10 @@
 Thinking about the SnoWears Minimalist Baggy Snow Pants? This guide gathers the listed specs and size chart, including the fleece lining and reflective strips.
 
 <p align="center">
+  <a href="https://snowears.com/products/snowears-minimalist-baggy-snow-pants-unisex"><img src="https://snowears.com/cdn/shop/files/doorek-violet-vandal-baggy-snow-jacket-unisex-3992315.png" width="280" alt="SnoWears Minimalist Baggy Snow Pants shown in black, worn with a separate jacket, sold by Snowears"></a>
+</p>
+
+<p align="center">
   <a href="https://pickmondo.com/go/snowears"><img src="https://img.shields.io/badge/SHOP%20SNOWEARS%20MINIMALIST%20SNOW%20PANTS%20%E2%86%92-AFFILIATE%20LINK-2ea44f?style=for-the-badge" alt="SHOP SNOWEARS MINIMALIST SNOW PANTS (affiliate link)"></a>
 </p>
 
